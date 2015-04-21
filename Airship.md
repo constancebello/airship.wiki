@@ -1,1 +1,0 @@
-This is the home page for the Airship wiki. Technical instructions that wouldn't fit well in the README may be found here.
